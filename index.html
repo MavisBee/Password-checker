@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Password Strength Checker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Password Strength Checker</h1>
+        <input type="password" id="passwordInput" placeholder="Type your password..." />
+        <div id="strengthBar">
+            <div id="strengthFill"></div>
+        </div>
+        <ul id="rulesList">
+            <li id="lengthRule">❌ At least 8 characters</li>
+            <li id="upperRule">❌ At least one uppercase letter</li>
+            <li id="numberRule">❌ At least one number</li>
+            <li id="specialRule">❌ At least one special character (!@#$%^&*)</li>
+        </ul>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
